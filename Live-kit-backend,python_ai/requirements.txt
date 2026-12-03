@@ -1,0 +1,7 @@
+livekit-agents>=0.12.1
+livekit-plugins-openai>=0.10.9
+livekit-plugins-silero>=0.7.4
+dotenv
+livekit-plugins-elevenlabs>=0.8.1
+numpy==1.5
+onnxruntime==1.15.1
